@@ -77,7 +77,7 @@ npm run dev         # Start development server (0.0.0.0:3000)
 npm run build       # Create static export build in out/
 npm run lint        # Run ESLint
 npm run typecheck   # Run TypeScript type checking
-npm test            # Run Node test runner (tests/*.test.mjs)
+npm test            # Run Node test runner (tests/*.test.mjs; currently no test files)
 ```
 
 For a production static export with canonical URLs and `sitemap.xml`:

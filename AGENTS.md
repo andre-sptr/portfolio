@@ -7,7 +7,7 @@
 ## Verification Commands
 - Typecheck: `npm run typecheck`
 - Lint: `npm run lint`
-- Test: `npm test`
+- Test: `npm test` (currently a 0-test no-op until `tests/*.test.mjs` files are added)
 - Build: `npm run build`
 
 ## Guardrails
