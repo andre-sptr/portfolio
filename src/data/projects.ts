@@ -116,7 +116,7 @@ export const projects: ProjectItem[] = [
     period: "2026",
     tags: ["Website", "AI Agent Tools", "Next.js"],
     github: "https://github.com/andre-sptr/aet-ai-platform",
-    href: "https://www.aetpcr.site/",
+    href: "https://aetpcr.site/",
     image: "/projects/AET-AI.png",
     images: [
       "/projects/AET-AI.png",
