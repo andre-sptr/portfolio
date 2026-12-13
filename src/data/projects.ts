@@ -28,7 +28,7 @@ export const projects: ProjectItem[] = [
     period: "2026",
     tags: ["Website", "Useful Tools", "RF Engineering", "GIS"],
     github: "https://github.com/andre-sptr/rf-link-planner",
-    href: "https://rf.andresptr.site/",
+    href: "https://rf.andresptr.id/",
     image: "/projects/LinkSight-RF.png",
     images: [
       "/projects/LinkSight-RF.png",
@@ -50,7 +50,7 @@ export const projects: ProjectItem[] = [
     period: "2026",
     tags: ["Website", "Useful Tools", "RF Engineering", "WebGL"],
     github: "https://github.com/andre-sptr/3d-antenna",
-    href: "https://antenna.andresptr.site/",
+    href: "https://antenna.andresptr.id/",
     image: "/projects/AntennaLab-3D.png",
     images: [
       "/projects/AntennaLab-3D.png",
@@ -72,7 +72,7 @@ export const projects: ProjectItem[] = [
     period: "2026",
     tags: ["Website", "Useful Tools", "RF Engineering", "3D Scrollytelling"],
     github: "https://github.com/andre-sptr/over-the-air",
-    href: "https://radio.andresptr.site/",
+    href: "https://radio.andresptr.id/",
     image: "/projects/Over-the-Air.png",
     images: [
       "/projects/Over-the-Air.png",
@@ -94,7 +94,7 @@ export const projects: ProjectItem[] = [
     period: "2026",
     tags: ["Website", "AI Agent Tools", "WhatsApp Agent", "Three.js"],
     github: "https://github.com/andre-sptr/bubu-ai",
-    href: "https://waha.andresptr.site/",
+    href: "https://waha.andresptr.id/",
     image: "/projects/Bubu-AI.png",
     images: [
       "/projects/Bubu-AI.png",
@@ -139,7 +139,7 @@ export const projects: ProjectItem[] = [
     period: "2026",
     tags: ["Website", "Useful Tools", "Self-Hosted", "File Storage"],
     github: "https://github.com/andre-sptr/cloud-file-manager",
-    href: "https://cloud.andresptr.site",
+    href: "https://cloud.andresptr.id",
     image: "/projects/VPS-File-Hub.png",
     images: [
       "/projects/VPS-File-Hub.png",
@@ -161,7 +161,7 @@ export const projects: ProjectItem[] = [
     period: "2026",
     tags: ["Website", "Useful Tools", "PDF", "OCR"],
     github: "https://github.com/andre-sptr/pdf-workbench",
-    href: "https://pdf.andresptr.site/",
+    href: "https://pdf.andresptr.id/",
     image: "/projects/PDF-Workbench.png",
     images: [
       "/projects/PDF-Workbench.png",
@@ -204,7 +204,7 @@ export const projects: ProjectItem[] = [
     metaBadge: "Digital Studio • Live Platform",
     period: "2026",
     tags: ["Website", "Digital Studio", "Next.js", "Bilingual"],
-    href: "https://neurostack.andresptr.site/",
+    href: "https://neurostack.andresptr.id/",
     image: "/projects/NeuroStack.png",
     images: [
       "/projects/NeuroStack.png",

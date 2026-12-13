@@ -1,6 +1,6 @@
 # Andre Saputra — Portfolio
 
-Personal portfolio website for **Andre Saputra** (RF & Network Engineer), live at [andresptr.site](https://andresptr.site). Built as a statically exported Next.js (App Router) site with React, TypeScript, Tailwind CSS, a custom WebGL Obsidian Silk shader background, and dedicated detail pages.
+Personal portfolio website for **Andre Saputra** (RF & Network Engineer), live at [andresptr.id](https://andresptr.id). Built as a statically exported Next.js (App Router) site with React, TypeScript, Tailwind CSS, a custom WebGL Obsidian Silk shader background, and dedicated detail pages.
 
 ## Tech Stack
 
@@ -27,15 +27,15 @@ Personal portfolio website for **Andre Saputra** (RF & Network Engineer), live a
 
 | # | Project | Category | Live | Source |
 | --- | --- | --- | --- | --- |
-| 01 | **LinkSight RF**: Interactive RF link budget, single-repeater relay, and SRTM30m Fresnel zone planner | Useful Tools | [rf.andresptr.site](https://rf.andresptr.site/) | [rf-link-planner](https://github.com/andre-sptr/rf-link-planner) |
-| 02 | **AntennaLab 3D**: Interactive 3D far-field antenna pattern and RF propagation lab | Useful Tools | [antenna.andresptr.site](https://antenna.andresptr.site/) | [3d-antenna](https://github.com/andre-sptr/3d-antenna) |
-| 03 | **Over the Air**: Six-chapter 3D scrollytelling guide to two-way radio signal propagation | Website | [radio.andresptr.site](https://radio.andresptr.site/) | [over-the-air](https://github.com/andre-sptr/over-the-air) |
-| 04 | **Bubu AI**: Multimodal WhatsApp AI assistant and real-time 3D SSE pipeline observatory | AI Agent Tools | [waha.andresptr.site](https://waha.andresptr.site/) | [bubu-ai](https://github.com/andre-sptr/bubu-ai) |
+| 01 | **LinkSight RF**: Interactive RF link budget, single-repeater relay, and SRTM30m Fresnel zone planner | Useful Tools | [rf.andresptr.id](https://rf.andresptr.id/) | [rf-link-planner](https://github.com/andre-sptr/rf-link-planner) |
+| 02 | **AntennaLab 3D**: Interactive 3D far-field antenna pattern and RF propagation lab | Useful Tools | [antenna.andresptr.id](https://antenna.andresptr.id/) | [3d-antenna](https://github.com/andre-sptr/3d-antenna) |
+| 03 | **Over the Air**: Six-chapter 3D scrollytelling guide to two-way radio signal propagation | Website | [radio.andresptr.id](https://radio.andresptr.id/) | [over-the-air](https://github.com/andre-sptr/over-the-air) |
+| 04 | **Bubu AI**: Multimodal WhatsApp AI assistant and real-time 3D SSE pipeline observatory | AI Agent Tools | [waha.andresptr.id](https://waha.andresptr.id/) | [bubu-ai](https://github.com/andre-sptr/bubu-ai) |
 | 05 | **AET AI Platform**: Multi-mode AI workspace (Smart Companion, Academic Writer, Coding Expert) for AET PCR | AI Agent Tools | [aetpcr.site](https://aetpcr.site/) | [aet-ai-platform](https://github.com/andre-sptr/aet-ai-platform) |
-| 06 | **VPS File Hub**: Self-hosted file storage hub with batch uploads, MIME/signature verification, and share links | Useful Tools | [cloud.andresptr.site](https://cloud.andresptr.site) | [cloud-file-manager](https://github.com/andre-sptr/cloud-file-manager) |
-| 07 | **PDF Workbench**: Privacy-first browser PDF toolkit with 18 document utilities and OCR extraction | Useful Tools | [pdf.andresptr.site](https://pdf.andresptr.site/) | [pdf-workbench](https://github.com/andre-sptr/pdf-workbench) |
+| 06 | **VPS File Hub**: Self-hosted file storage hub with batch uploads, MIME/signature verification, and share links | Useful Tools | [cloud.andresptr.id](https://cloud.andresptr.id) | [cloud-file-manager](https://github.com/andre-sptr/cloud-file-manager) |
+| 07 | **PDF Workbench**: Privacy-first browser PDF toolkit with 18 document utilities and OCR extraction | Useful Tools | [pdf.andresptr.id](https://pdf.andresptr.id/) | [pdf-workbench](https://github.com/andre-sptr/pdf-workbench) |
 | 08 | **REKAPAL**: Oil palm plantation lot & financial operations workspace with Telegram bot notifications | Website | [rekapal.site](https://rekapal.site) | [my-sawit](https://github.com/andre-sptr/my-sawit) |
-| 09 | **NeuroStack**: Bilingual light-first landing page for website, software, and automation services | Website | [neurostack.andresptr.site](https://neurostack.andresptr.site/) | Private |
+| 09 | **NeuroStack**: Bilingual light-first landing page for website, software, and automation services | Website | [neurostack.andresptr.id](https://neurostack.andresptr.id/) | Private |
 
 ## Project Structure
 
@@ -68,7 +68,7 @@ Open `http://localhost:3000` in your browser (`next dev` binds to `0.0.0.0:3000`
 
 See [`.env.example`](.env.example):
 
-- `NEXT_PUBLIC_SITE_URL` — Optional absolute production origin (e.g., `https://andresptr.site`). Sets `metadataBase`, canonical URLs, Open Graph URLs, `Person` JSON-LD `url`/`image`, `robots.txt` sitemap link, and `sitemap.xml` entries. Leave unset to omit canonical URLs and sitemap entries.
+- `NEXT_PUBLIC_SITE_URL` — Optional absolute production origin (e.g., `https://andresptr.id`). Sets `metadataBase`, canonical URLs, Open Graph URLs, `Person` JSON-LD `url`/`image`, `robots.txt` sitemap link, and `sitemap.xml` entries. Leave unset to omit canonical URLs and sitemap entries.
 
 ## Available Scripts
 
@@ -83,7 +83,7 @@ npm test            # Run Node test runner (tests/*.test.mjs; currently no test 
 For a production static export with canonical URLs and `sitemap.xml`:
 
 ```bash
-NEXT_PUBLIC_SITE_URL=https://andresptr.site npm run build
+NEXT_PUBLIC_SITE_URL=https://andresptr.id npm run build
 ```
 
 Static assets are generated in `out/` with `images.unoptimized: true` and `trailingSlash: true`.

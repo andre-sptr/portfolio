@@ -1,7 +1,7 @@
 # Portfolio (`andre-gravity-portfolio`)
 
 ## Architecture & Runtime
-- Next.js static export site for `https://andresptr.site`.
+- Next.js static export site for `https://andresptr.id`.
 - Static build outputs to `out/` and is served via OpenResty from `/opt/1panel/apps/openresty/openresty/www/sites/andresptr.site/index`.
 
 ## Verification Commands
