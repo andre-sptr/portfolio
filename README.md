@@ -55,7 +55,7 @@ src/
 
 ## Getting Started
 
-Requires **Node.js >= 22.18.0** and npm.
+Requires **Node.js >= 22.18.0** and npm. Run the following commands on a development machine.
 
 ```bash
 npm ci
@@ -63,6 +63,8 @@ npm run dev
 ```
 
 Open `http://localhost:3000` in your browser (`next dev` binds to `0.0.0.0:3000`).
+
+On the VPS, port 3000 is reserved for WAHA. For a private preview, use a separate checkout with dependencies installed and an available loopback port, for example `./node_modules/.bin/next dev --hostname 127.0.0.1 --port 3010`.
 
 ## Environment Variables
 
